@@ -10,11 +10,8 @@ node_modules/
 package-lock.json
 
 # Environment files for root scripts
-.env
-.env.local
 
 # Editor directories and files
-.vscode/
 .idea/
 .DS_Store
 *.suo
@@ -25,3 +22,4 @@ package-lock.json
 
 # Misc
 *.local
+config.bat
